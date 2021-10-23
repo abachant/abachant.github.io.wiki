@@ -1,13 +1,13 @@
 Projects
 * Atelier
-** Readme
+* * Readme
 * * Improve speed
-** Host
+* * Host
 * Catwalk
-** Readme
-** Accessibility
-** Host
+* * Readme
+* * Accessibility
+* * Host
 * Bandayd
-** Fill out MVP features
-** Host
+* * Fill out MVP features
+* * Host
 
