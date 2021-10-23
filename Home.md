@@ -1,7 +1,7 @@
 Projects
 * Atelier
 ** Readme
-** Improve speed
+* * Improve speed
 ** Host
 * Catwalk
 ** Readme
